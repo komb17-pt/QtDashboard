@@ -1,0 +1,14 @@
+CompileFlags:
+  CompilationDatabase: build/
+
+Diagnostics:
+  UnusedIncludes: Strict
+  ClangTidy:
+    Add:
+      - modernize-*
+      - bugprone-*
+      - performance-*
+      - readability-braces-around-statements
+    Remove:
+      - modernize-use-trailing-return-type
+      - performance-enum-size
