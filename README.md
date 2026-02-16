@@ -2,6 +2,8 @@
 
 Real-time macOS system monitor built with Qt 6.9 / QML + C++.
 
+![Screenshot](asset/Screenshot.png)
+
 ## What it does
 
 Reads live system metrics from the macOS kernel and displays them in an animated dark-themed dashboard:
